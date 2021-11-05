@@ -1,6 +1,4 @@
 App21-01 Student Enrolments
-App211-enrollments
-
 Description
 This app is modelled on the way BNU (Bucks New University) works, and this is similar to most universities in the uk.
 See BSc Awards
@@ -33,14 +31,14 @@ BB1DSC1	BSc Data Science
 BB1BMI1	BSc Business Management and Information Technology
 To be replaced by students own screen shot
 
-Enrolments Tests Stage 1
+(https://github.com/BNU-CO452/bluej-apps21-Irtaza474/blob/master/app211-enrollments/tests/screenshot%20of%20test%20stage%201.PNG)
 
 To be replaced by a link to the students own text file
 
-Tests Stage 1
+(https://github.com/BNU-CO452/bluej-apps21-Irtaza474/blob/master/app211-enrollments/tests/Test01.txt)
 
 New Requirements
-A new class called Module and create a suitable constructor
+A new class called Module
 Variables for the code, title and credit value for a Module
 Methods to get the value of those variables
 A method to set a value for the module's credit.
@@ -62,6 +60,7 @@ To be replaced by students own screen shot including the students own details
 Enrolments Tests Stage 1
 
 To be replaced by links to the students own text files
+(https://github.com/BNU-CO452/bluej-apps21-Irtaza474/blob/master/app211-enrollments/tests/Stage%201.txt)
 
 Tests Stage 1 Tests Stage 2
 
